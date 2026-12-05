@@ -1,16 +1,16 @@
 {
   "mongoURI": "mongodb+srv://bothot786_db_user:46ms9JOwE28hzVtl@cluster0.pfuswls.mongodb.net/?appName=Cluster0",
   "appstateSyncMinutes": 10,
-  "ownerID": "100075933317520",
+  "ownerID": "61590284352509",
   "adminIDs": [
-    "61589228205444",
+    "61597287536020",
     "ADMIN_ID_2"
   ],
   "supportIDs": [
-    "100075933317520",
+    "61590284352509",
     "SUPPORT_ID_2"
   ],
-  "adminInboxThreadID": "61590672685861",
+  "adminInboxThreadID": "61590284352509",
   "prefix": "*",
   "fcaOptions": {
     "forceLogin": false,
